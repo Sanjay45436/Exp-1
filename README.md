@@ -43,7 +43,7 @@ Design the database with tables for Customer, Account, and Transaction.
 
 ## Activity diagram
 
-<img width="1241" height="881" alt="Screenshot 2026-10-28 135057" src="https://github.com/user-attachments/assets/fd152da8-d5e4-4157-96e7-04dbb71aecbe" />
+<img width="1237" height="896" alt="image" src="https://github.com/user-attachments/assets/b8f9cffd-63d2-42fb-a556-acbeee0de1cf" />
 
 ## Communication diagram
 
